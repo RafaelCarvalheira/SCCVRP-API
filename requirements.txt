@@ -1,0 +1,13 @@
+# Orquestrador VRP - Dependências Python
+
+# HTTP Requests
+requests>=2.31.0
+
+# Progress bar
+tqdm>=4.66.0
+
+# Opcional: validação de JSON
+jsonschema>=4.20.0
+
+# Para desenvolvimento/debug
+python-dotenv>=1.0.0

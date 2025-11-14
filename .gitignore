@@ -31,3 +31,30 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Python VRP Orchestrator ###
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# VRP Orchestrator outputs
+results/*.json
+results/*.csv
+results/logs/*.log
+
+# Debug and test outputs
+debug_response_*.json
+test_output_*.json
+
+# Environment variables
+.env
+
+# Temporary files
+.gitignore_vrp
